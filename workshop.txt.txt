@@ -1,1 +1,2 @@
 how are u?
+int a=10
