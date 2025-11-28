@@ -1,2 +1,2 @@
-how are u?
-int a=5
+a=5
+
